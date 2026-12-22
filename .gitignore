@@ -1,0 +1,4 @@
+# 生成的大体积二进制压缩包不提交到 Git，改由 GitHub Release 或对象存储分发
+dist/
+*.zip
+.DS_Store
